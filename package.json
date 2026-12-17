@@ -20,6 +20,6 @@
     "@esbuild-plugins/node-globals-polyfill": "^0.2.3",
     "@esbuild-plugins/node-modules-polyfill": "^0.2.2",
     "typescript": "^5.0.2",
-    "vite": "^4.4.5"
+    "vite": "^6.4.6"
   }
 }
